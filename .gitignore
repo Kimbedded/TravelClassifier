@@ -2,7 +2,7 @@
 # 데이터셋 (절대 커밋 X — 수 GB)
 # ─────────────────────────────────────────────
 data/raw/
-data/raw_orphan/
+data/raw_orphans/
 data/normalized/
 data/normalized_orphan/
 data/junk_only/
