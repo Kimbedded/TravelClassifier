@@ -1,0 +1,14 @@
+{
+  "input_total": 1737,
+  "dropped_corrupt": 1,
+  "dropped_small": 0,
+  "dropped_extreme_aspect": 1,
+  "dropped_exact_duplicate": 12,
+  "dropped_burst_redundant": 2,
+  "kept": 1721,
+  "retention_rate": 99.08,
+  "burst_size_distribution": {
+    "1": 1715,
+    "2": 4
+  }
+}

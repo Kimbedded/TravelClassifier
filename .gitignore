@@ -1,0 +1,87 @@
+# ─────────────────────────────────────────────
+# 데이터셋 (절대 커밋 X — 수 GB)
+# ─────────────────────────────────────────────
+data/raw/
+data/raw_orphan/
+data/normalized/
+data/normalized_orphan/
+data/junk_only/
+data/synthetic_junk/
+data/misc_junk_review/
+data/**/*.jpg
+data/**/*.jpeg
+data/**/*.png
+data/**/*.heic
+data/**/*.webp
+
+# ─────────────────────────────────────────────
+# 라벨링 결과 (선택 — 정책 결정 필요)
+# ─────────────────────────────────────────────
+labels.jsonl
+labels.*.jsonl
+*.jsonl
+
+# ─────────────────────────────────────────────
+# 캐시 파일 (점 파일들)
+# ─────────────────────────────────────────────
+.clean_cache.json
+.junk_filter_cache.json
+.labeler_cache.json
+.*.tmp
+*.cache
+
+# ─────────────────────────────────────────────
+# 시크릿 (절대 커밋 X)
+# ─────────────────────────────────────────────
+.env
+.env.*
+*.key
+*.pem
+secrets/
+api_keys.txt
+
+# ─────────────────────────────────────────────
+# 모델 weight / checkpoint
+# ─────────────────────────────────────────────
+*.pt
+*.pth
+*.ckpt
+*.onnx
+*.bin
+checkpoints/
+runs/
+logs/
+wandb/
+mlruns/
+lightning_logs/
+
+# ─────────────────────────────────────────────
+# Python 환경
+# ─────────────────────────────────────────────
+venv/
+.venv/
+env/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ipynb_checkpoints/
+
+# ─────────────────────────────────────────────
+# OS / IDE
+# ─────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# ─────────────────────────────────────────────
+# 결과 리포트 (선택 — 작으니 커밋해도 OK)
+# ─────────────────────────────────────────────
+# report.json          # 주석 처리하면 커밋됨
+# report_orphan.json
